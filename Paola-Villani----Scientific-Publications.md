@@ -1,37 +1,37 @@
 * Paola Villani  - Scientific Publications  
-** {{cita web|https://re.public.polimi.it/browse?type=author&order=DESC&rpp=20&authority=rp00584#.WvnFgn--mM8 | Paola Villani  - Scientific Publications }}
+** {{https://re.public.polimi.it/browse?type=author&order=DESC&rpp=20&authority=rp00584#.WvnFgn--mM8 | Paola Villani  - Scientific Publications }}
 http://orcid.org/0000-0002-7215-5058 
  
 
 
 * Paola Villani, ''La logistica e il ruolo di Novara'' Protecta, anno XXXII, n.5/2018 Roma,    ISSN 1121-3124
-** {{cita web|http://www.protectaweb.it/mobilita-e-trasporti/la-logistica-e-il-ruolo-di-novara/| La logistica e il ruolo di Novara}}
+** {{http://www.protectaweb.it/mobilita-e-trasporti/la-logistica-e-il-ruolo-di-novara/| La logistica e il ruolo di Novara}}
 
 
 
 * Franco Annunziata, Marco Ponti, Paola Villani, ''Sistema infrastrutturale esistente: proposta per un metodo di gestione''   Strade&Autostrade  Maggio/Giugno 2018, n.129 anno XXII, Edi-Cem, Milano ISSN	1723-
 2155   1723-2155    
-** {{cita web|http://hdl.handle.net/11311/1052960 | Sistema infrastrutturale esistente}}
+** {{http://hdl.handle.net/11311/1052960 | Sistema infrastrutturale esistente}}
 
 
 
 
 * Paola Villani, ''Strade e ambiente: la grande responsabilità di chi si occupa di infrastrutture' ' Strade&Autostrade  
 Maggio/Giugno 2018, n.129 XXII, Edi-Cem, Milano ISSN1723-2155   1723-2163    
-** {{cita web|http://www.stradeeautostrade.it | Punto di vista}}
-** {{cita web|http://hdl.handle.net/11311/1052977 | Editoriale}}
+** {{http://www.stradeeautostrade.it | Punto di vista }}
+** {{http://hdl.handle.net/11311/1052977 | Editoriale}}
 
 
 
 * Paola Villani, ''Bandiere di comodo e misure idonee al contrasto' ' Parere richiesto dal Preside C.I.F.I. Sezione di 
 Verona 30 marzo 2018
-** {{cita web|http://hdl.handle.net/11311/1050470 | Bandiere di comodo e misure idonee al contrasto}}
+** {{http://hdl.handle.net/11311/1050470 | Bandiere di comodo e misure idonee al contrasto}}
 
 
 
 * Agostino Fornaroli, Paola Villani, ''Mobility management. Un bilancio dopo venti anni ' ' – Smartcity & Mobility Lab,  
 marzo/aprile 2018  ISSN 2281-6534 	** {{cita web|http://hdl.handle.net/11311/1047516 }}    
-** {{cita web|http://www.mobilitylab.it/images/archivio-pdf/SCML_23.pdf }}
+** {{http://www.mobilitylab.it/images/archivio-pdf/SCML_23.pdf }}
    
 
 
@@ -42,138 +42,112 @@ marzo/aprile 2018  ISSN 2281-6534 	** {{cita web|http://hdl.handle.net/11311/104
 * Angelo Nogara, Paola Villani, ''Illuminazione stradale dinamica “efficiente”: su quali tecnologie puntare' '   
 Strade&Autostrade  Marzo/Aprile 2018, n.128 anno XXII, Edi-Cem, Milano ISSN	1723-2155   1723-
 2163    
-** {{cita web|http://www.stradeeautostrade.it | Illuminazione stradale dinamica “efficiente}}
-** {{cita web|http://hdl.handle.net/11311/1044335}}
+** {{http://www.stradeeautostrade.it | Illuminazione stradale dinamica “efficiente}}
+** {{http://hdl.handle.net/11311/1044335}}
 
 
 
-"Sulle banchine al gran ballo dei miliardi e dei commi " Protecta, anno XXXII, n.2/2018 Roma,    ISSN 
+* Paola Villani,"Sulle banchine al gran ballo dei miliardi e dei commi " Protecta, anno XXXII, n.2/2018 Roma,    ISSN 
 1121-3124
-http://hdl.handle.net/11311/1042933 
-https://re.public.polimi.it/retrieve/255910/Sulle%20banchine%20al%20gran%20ballo%20dei%20miliardi
-%20e%20dei%20commi.pdf 
+{{http://hdl.handle.net/11311/1042933}} 
+{{https://re.public.polimi.it/retrieve/255910/Sulle%20banchine%20al%20gran%20ballo%20dei%20miliardi
+%20e%20dei%20commi.pdf}} 
 
 
 
-"La politica dei trasporti in Italia: le infrastrutture portuali" con Ademar Nogueira do Nascimento 
+* Ademar Nogueira do Nascimento, Paola Villani,"La politica dei trasporti in Italia: le infrastrutture portuali"   
 Strade&Autostrade 127 Gennaio/Febbraio 2018, n.127 anno XXII, Edi-Cem, Milano ISSN	1723-2155   
 1723-2163    
-http://hdl.handle.net/11311/1040245
+{{http://hdl.handle.net/11311/1040245}}
 
 
 
-“Dal ferro al territorio” con Francesco Annunziata, LeStrade Numero 1/2018 ISSN 0373-2916   pag 62-
+* Franco Annunziatam Paola Villani,“Dal ferro al territorio” , LeStrade Numero 1/2018 ISSN 0373-2916   pag 62-
 65, gennaio 2018
-https://issuu.com/rivistefiaccola  https://issuu.com/rivistefiaccola/docs/lestrade_1-2_2018 
-http://hdl.handle.net/11311/1040257
+{{https://issuu.com/rivistefiaccola  https://issuu.com/rivistefiaccola/docs/lestrade_1-2_2018}} 
+{{http://hdl.handle.net/11311/1040257}}
 
 
 
+* Paola Villani, “Parcheggio ristorante" Parere richiesto dal Comune di Forte dei Marmi (LU) 12 dicembre 2017
 
-Anno  2017
+* Paola Villani,“Parcheggi e fossati" Parere richiesto dal Comune di Forte dei Marmi (LU) 15 novembre 2017
 
- 
+* Paola Villani,“Parcheggio Melato - Spitzer" Parere richiesto dal Comune di Forte dei Marmi (LU) 6 novembre 2017
 
-
-“Parcheggio ristorante" Parere richiesto dal Comune di Forte dei Marmi (LU) 12 dicembre 2017
-
-“Parcheggi e fossati" Parere richiesto dal Comune di Forte dei Marmi (LU) 15 novembre 2017
-
-“Parcheggio Melato - Spitzer" Parere richiesto dal Comune di Forte dei Marmi (LU) 6 novembre 2017
-
-“Via XX Settembre: ipotesi di modificazione dell’attuale regime di circolazione" Parere richiesto dal 
+* Paola Villani, “Via XX Settembre: ipotesi di modificazione dell’attuale regime di circolazione" Parere richiesto dal 
 Comune di Forte dei Marmi (LU) 21 settembre 2017
 
 
-“Estudo comparativo do desempenho portuário entre Itália e Brasil”   SUSTAIN-T Technologies for 
-sustainable development - ERASMUS MUNDUS Action 2 Strand 1 Lot 7, EACEA/18/13  Grant 
-Agreement 2014?0871/ 001?001 EM Action 2 Partnership - Post-doctorate  
-http://em-smart2.eu/general_information  
-http://portal.antaq.gov.br/index.php/portos/sistema-de-desempenho-portuario/ 
-
-
-
-“Manutenzione stradale: riutilizzo, recupero e buoni propositi” con Samantha Di Mauro, Protecta, 
+* Samantha Di Mauro, Paola Villani, “Manutenzione stradale: riutilizzo, recupero e buoni propositi” , Protecta, 
 07/2017, Roma,     ISSN 1121-3124  
-http://protectaweb.it/ambiente/ambiente/2864-manutenzione-stradale-riutilizzo-recupero-e-buoni-
-propositi 
-http://hdl.handle.net/11311/1045591
+{{http://protectaweb.it/ambiente/ambiente/2864-manutenzione-stradale-riutilizzo-recupero-e-buoni-
+propositi}} 
+{{http://hdl.handle.net/11311/1045591}}
 
 
 
-"Strade, autostrade e chiusure per incendi "  Strade&Autostrade Settembre/Ottobre 2017, n.125 anno 
+* Paola Villani, "Strade, autostrade e chiusure per incendi "  Strade&Autostrade Settembre/Ottobre 2017, n.125 anno 
 XXI, Edi-Cem, Milano ISSN	1723-2155   1723-2163    
-  http://hdl.handle.net/11311/1031435 
-http://www.stradeeautostrade.it/ambiente/ambiente-e-territorio/2017-09-26/strade-autostrade-e-chiusure-per-incendi-61352/ 
+ {{ http://hdl.handle.net/11311/1031435 }}
+{{http://www.stradeeautostrade.it/ambiente/ambiente-e-territorio/2017-09-26/strade-autostrade-e-chiusure-per-incendi-61352/}} 
 
 
 
-“Scenari e mobilità a Milano” Strade&Autostrade Luglio/Agosto 2017, n.124 anno XXI, Edi-Cem, Milano 
+* Paola Villani, “Scenari e mobilità a Milano” Strade&Autostrade Luglio/Agosto 2017, n.124 anno XXI, Edi-Cem, Milano 
 ISSN	1723-2163    1723-2155   
-http://hdl.handle.net/11311/1027249 
-http://www.stradeeautostrade.it/viabilita/traffico-e-mobilita/2017-07-25/scenari-e-mobilita-a-milano-
+{{http://hdl.handle.net/11311/1027249 }}
+{{http://www.stradeeautostrade.it/viabilita/traffico-e-mobilita/2017-07-25/scenari-e-mobilita-a-milano-
 60392/?utm_source=S%26A+online+newsletter&utm_campaign=8522936bd5-
 Strade_Autostrade_online_Agosto+2017&utm_medium=email&utm_term=0_e38f123fd6-8522936bd5-
-28319925 
+28319925 }}
 
 
-"Mobilità elettrica: le verità nascoste (e scomode)" Protecta, 06/2017, Roma,    
+* Paola Villani, "Mobilità elettrica: le verità nascoste (e scomode)" Protecta, 06/2017, Roma,    
 ISSN 1121-3124  
 http://www.protectaweb.it/mobilita-trasporti/mobilita-sostenibile/2814-mobilita-elettrica-le-verita-nascoste-e-scomode 
 http://protectaweb.it/mobilita-trasporti
 http://hdl.handle.net/11311/1027250
 
 
-
-“Transportation networks pattern of self-organised small hill towns in developing countries” Interweave   
-- ERASMUS MUNDUS partnership Asia Europe Action 2 Strand 1 Lot 11, EACEA/42/11 
-Grant Agreement 2013-2538 / 001-001 EM Action 2 Partnership  
-
-
-
-“Parere relativo all’incidente del 12 agosto 2013 sulla A4 Milano – Venezia, località Ponte Oglio - 
+* Paola Villani, “Parere relativo all’incidente del 12 agosto 2013 sulla A4 Milano – Venezia, località Ponte Oglio - 
 Grumello del Monte” Parere richiesto dai Periti Assicurativi per conto dello Studio Legale Murdolo di 
 Busto Arsizio in data 23 marzo 2017
 
 
+* Paola Villani, “Galleria sotterranea sotto l’Eufrate"  Contributo richiesto dall’Ing. Alessandro Cortona di Ivrea in data 23 febbraio 2017  
 
-“Galleria sotterranea sotto l’Eufrate"  Contributo richiesto dall’Ing. Alessandro Cortona di Ivrea in data 
-23 febbraio 2017  
 
-Anno  2016
 
-“Interventi correttivi sulla geometria: analisi  di casi studio” Atti del Seminario “Obiettivo Sicurezza 
-Stradale. Dalla progettazione funzionale alla manutenzione: analisi, soluzioni  e  interventi in ambito 
+* Paola Villani, “Interventi correttivi sulla geometria: analisi  di casi studio” Atti del Seminario “Obiettivo Sicurezza Stradale. Dalla progettazione funzionale alla manutenzione: analisi, soluzioni  e  interventi in ambito 
 urbano ed extraurbano” tenutosi in Aula Rogers - Politecnico di Milano in data  Primo dicembre 2016
 http://www.polimi.it/fileadmin/user_upload/master_corsi_perfezionamento/allegati/1478099452_Locandina.pdf 
 
 
 
-“Elementi di teoria della sicurezza stradale, attiva e passiva“ Atti del Seminario “Obiettivo Sicurezza 
-Stradale. Dalla progettazione funzionale alla manutenzione: analisi, soluzioni  e     
+* Paola Villani, “Elementi di teoria della sicurezza stradale, attiva e passiva“ Atti del Seminario “Obiettivo Sicurezza Stradale. Dalla progettazione funzionale alla manutenzione: analisi, soluzioni  e     
 interventi in ambito urbano ed extraurbano” tenutosi in Aula Rogers - Politecnico di Milano in data  
 Primo dicembre 2016  https://beep.metid.polimi.it/web/paola.villani/sicurezza-stradale 
 
 
-
-"Riqualificazioni in ambito urbano e modificazioni climatiche " Protecta, anno XXX, n.12/2016 Roma,    
+* Paola Villani, "Riqualificazioni in ambito urbano e modificazioni climatiche " Protecta, anno XXX, n.12/2016 Roma,    
 ISSN 1121-3124    http://hdl.handle.net/11311/997684 
 
 
-“Flussi di traffico a Milano con l’apertura dei cantieri M4” con Claudio Bacigalupo - Mobility Lab, n. 16 
+* Claudio Bacigalupo, Paola Villani, “Flussi di traffico a Milano con l’apertura dei cantieri M4” , Mobility Lab, n. 16 
 settembre ottobre 2016  ISSN 2281-6534  http://www.mobilitylab.it/images/archivio-pdf/SCML_16.pdf   pag. 22 –23   
 
 
-"Botanica applicata nei progetti di infrastrutture viarie" con Giuliano Sauli e Paolo Cornelini, 
-Strade&Autostrade [in corso di stampa] numero n° 119 Settembre/Ottobre ISSN 1723-2163
+* Paolo Cornelini, Giuliano Sauli, Paola Villani, "Botanica applicata nei progetti di infrastrutture viarie", 
+Strade&Autostrade  numero n° 119 Settembre/Ottobre 2016 ISSN 1723-2163
 http://hdl.handle.net/11311/995911
 
 
-"Dare valore alle reti esistenti" con Francesco Annunziata e Alfonso Annunziata, LeStrade Numero 
+* Alfonso Annunziata, Franco Annunziata, Paola Villani,  "Dare valore alle reti esistenti" , LeStrade Numero 
 6/2016 ISSN 0373-2916   pag 56-60 https://issuu.com/rivistefiaccola/docs/ls_06_2016
 
 
-“La Rete Stradale di Province e Comuni: Analisi Normativa ed Economico – Finanziaria”, Relazione al 
+* Paola Villani,  “La Rete Stradale di Province e Comuni: Analisi Normativa ed Economico – Finanziaria”, Relazione al 
 Convegno “Manutenzione, Patrimonializzazione, Certificazione e Asset finanziari di valorizzazione delle 
 strade” – Sala del Refettorio, Camera dei Deputati, Roma, 20 maggio 2016   
 http://hdl.handle.net/11311/990288 
